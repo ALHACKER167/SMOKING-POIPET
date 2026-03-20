@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="SMOKEKING — Toko Rokok dan Vape Premium. Ristik, Liquid, Vood, Riquit. Harga terbaik dalam IDR, THB, KHR.">
+<title>SMOKEKING — Premium Cigarette & Vape Store</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===================== TOP BAR ===================== -->
+<div class="topbar">
+  <div class="topbar-left">
+    <span><i class="fas fa-fire"></i> Premium Store</span>
+    <span><i class="fas fa-truck"></i> Pengiriman Cepat</span>
+    <span><i class="fas fa-shield-alt"></i> Produk Original</span>
+  </div>
+  <div class="topbar-social">
+    <a data-contact="telegram" href="#" target="_blank"><i class="fab fa-telegram"></i></a>
+    <a data-contact="whatsapp" href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a data-contact="facebook" href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a data-contact="instagram" href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo" onclick="SK.navigateTo('home')" style="cursor:pointer">
+      <div class="logo-mark">🚬</div>
+      <div class="logo-text">
+        <div class="logo-name text-gold">SMOKEKING</div>
+        <div class="logo-sub">Premium Store</div>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Cari rokok, vape, liquid, ristik...">
+      <button><i class="fas fa-search"></i></button>
+    </div>
+
+    <div class="header-actions">
+      <div class="currency-wrap">
+        <button class="currency-toggle" id="currencyToggle">
+          <span id="currLabel">IDR 🇮🇩</span>
+          <i class="fas fa-chevron-down" style="font-size:10px"></i>
+        </button>
+        <div class="currency-drop" id="currencyDrop">
+          <div class="currency-opt active" data-cur="IDR">🇮🇩 Rupiah (IDR)</div>
+          <div class="currency-opt" data-cur="THB">🇹🇭 Baht (THB)</div>
+          <div class="currency-opt" data-cur="KHR">🇰🇭 Riel (KHR)</div>
+        </div>
+      </div>
+      <button class="cart-btn" id="cartBtn">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Keranjang</span>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== PRIMARY NAV ===================== -->
+<nav class="primary-nav">
+  <div class="nav-inner">
+    <div class="nav-link active" data-page="home" data-cat="all"><i class="fas fa-home"></i> Beranda</div>
+    <div class="nav-link" data-cat="rokok"><i class="fas fa-smoking"></i> Rokok</div>
+    <div class="nav-link" data-cat="vape"><i class="fas fa-wind"></i> Vape &amp; POD</div>
+    <div class="nav-link" data-cat="liquid"><i class="fas fa-tint"></i> Liquid</div>
+    <div class="nav-link" data-cat="ristik"><i class="fas fa-leaf"></i> Ristik</div>
+    <div class="nav-link" data-cat="herbal"><i class="fas fa-seedling"></i> Herbal</div>
+    <div class="nav-link" data-cat="aksesoris"><i class="fas fa-tools"></i> Aksesoris</div>
+    <div class="nav-link" data-page="promo"><i class="fas fa-tag"></i> Promo</div>
+    <div class="nav-link" data-page="about"><i class="fas fa-store"></i> Tentang</div>
+    <div class="nav-link" data-page="contact"><i class="fas fa-headset"></i> Kontak</div>
+  </div>
+</nav>
+
+<!-- ===================== MARQUEE ===================== -->
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span>🔥 Flash Sale 20% Hari Ini</span>
+    <span>✦</span>
+    <span>🚬 Rokok Original Terjamin</span>
+    <span>✦</span>
+    <span>💨 Vape &amp; POD Terlengkap</span>
+    <span>✦</span>
+    <span>🌿 Ristik Vood &amp; Riquit Premium</span>
+    <span>✦</span>
+    <span>⚡ Order WA/TG Langsung Proses</span>
+    <span>✦</span>
+    <span>🎁 Gratis Ongkir Min Order 200K</span>
+    <span>✦</span>
+    <span>💱 Harga IDR — THB — KHR</span>
+    <span>✦</span>
+    <span>🔥 Flash Sale 20% Hari Ini</span>
+    <span>✦</span>
+    <span>🚬 Rokok Original Terjamin</span>
+    <span>✦</span>
+    <span>💨 Vape &amp; POD Terlengkap</span>
+    <span>✦</span>
+    <span>🌿 Ristik Vood &amp; Riquit Premium</span>
+    <span>✦</span>
+    <span>⚡ Order WA/TG Langsung Proses</span>
+    <span>✦</span>
+    <span>🎁 Gratis Ongkir Min Order 200K</span>
+    <span>✦</span>
+    <span>💱 Harga IDR — THB — KHR</span>
+    <span>✦</span>
+  </div>
+</div>
+
+<!-- ====================================================
+     PAGE: HOME
+     ==================================================== -->
+<div class="page-section active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span>Premium Quality Since 2020</span>
+        </div>
+        <h1 class="hero-h1">
+          Toko Rokok &amp;<br>
+          <span class="text-gold">Vape Premium</span><br>
+          Terpercaya #1
+        </h1>
+        <p class="hero-p">
+          Rokok, vape, ristik, liquid, dan aksesoris berkualitas tinggi. Tersedia dalam tiga mata uang — Rupiah, Baht, dan Riel. Pesan langsung via WhatsApp atau Telegram.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-gold btn-lg" onclick="document.getElementById('products-section').scrollIntoView({behavior:'smooth'})">
+            <i class="fas fa-shopping-bag"></i> Belanja Sekarang
+          </button>
+          <button class="btn btn-outline-gold btn-lg" onclick="SK.navigateTo('contact')">
+            <i class="fas fa-headset"></i> Hubungi Kami
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num text-gold" data-count="all">20</div>
+            <div class="stat-label">Produk</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num text-gold">10K+</div>
+            <div class="stat-label">Pelanggan</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num text-gold">3</div>
+            <div class="stat-label">Mata Uang</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-icon">💨</div>
+          <div class="hero-card-info">
+            <div class="hero-card-name">SMOK Nord 5 — Best Seller</div>
+            <div class="hero-card-price">Rp 620.000</div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon">🌿</div>
+          <div class="hero-card-info">
+            <div class="hero-card-name">Riquit Gold Edition — New</div>
+            <div class="hero-card-price">Rp 35.000</div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon">🧪</div>
+          <div class="hero-card-info">
+            <div class="hero-card-name">Nasty Juice Salt — Hot</div>
+            <div class="hero-card-price">Rp 85.000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <div class="sec" id="products-section">
+
+    <!-- Promo strip -->
+    <div class="promo-strip">
+      <div class="promo-strip-text">
+        <h3>🔥 Flash Sale — Hari Ini Saja!</h3>
+        <p>Diskon khusus pembelian pertama. Gunakan kode promo berikut saat checkout.</p>
+      </div>
+      <div class="promo-code-box" id="promoCode" title="Klik untuk menyalin">SMOKE20</div>
+    </div>
+
+    <!-- Category pills -->
+    <div class="cat-pills">
+      <div class="cat-pill active" data-cat="all"><i class="fas fa-th"></i> Semua <span class="count">(<span data-count="all">0</span>)</span></div>
+      <div class="cat-pill" data-cat="rokok"><i class="fas fa-smoking"></i> Rokok <span class="count">(<span data-count="rokok">0</span>)</span></div>
+      <div class="cat-pill" data-cat="vape"><i class="fas fa-wind"></i> Vape <span class="count">(<span data-count="vape">0</span>)</span></div>
+      <div class="cat-pill" data-cat="liquid"><i class="fas fa-tint"></i> Liquid <span class="count">(<span data-count="liquid">0</span>)</span></div>
+      <div class="cat-pill" data-cat="ristik"><i class="fas fa-leaf"></i> Ristik <span class="count">(<span data-count="ristik">0</span>)</span></div>
+      <div class="cat-pill" data-cat="herbal"><i class="fas fa-seedling"></i> Herbal <span class="count">(<span data-count="herbal">0</span>)</span></div>
+      <div class="cat-pill" data-cat="aksesoris"><i class="fas fa-tools"></i> Aksesoris <span class="count">(<span data-count="aksesoris">0</span>)</span></div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+
+</div>
+
+<!-- ====================================================
+     PAGE: PROMO
+     ==================================================== -->
+<div class="page-section" id="page-promo">
+  <div class="page-hero">
+    <div class="sec-tag" style="justify-content:center;margin-bottom:10px">Penawaran Spesial</div>
+    <h1><span class="text-gold">Promo &amp; Diskon</span></h1>
+    <p>Dapatkan penawaran terbaik setiap harinya. Harga spesial untuk pelanggan setia.</p>
+  </div>
+  <div class="sec">
+    <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-bottom:40px;">
+
+      <div class="card" style="padding:24px;">
+        <div style="font-size:40px;margin-bottom:14px;">🔥</div>
+        <h3 style="font-size:18px;margin-bottom:8px;">Flash Sale Harian</h3>
+        <p style="font-size:13px;margin-bottom:16px;">Diskon 20% untuk semua produk vape dan liquid. Berlaku setiap hari pukul 12.00 – 14.00.</p>
+        <div class="promo-code-box" onclick="navigator.clipboard.writeText('FLASH20').then(()=>SK.toast('✅ Kode disalin!'))" style="display:inline-block;font-size:13px;padding:7px 16px;">FLASH20</div>
+      </div>
+
+      <div class="card" style="padding:24px;">
+        <div style="font-size:40px;margin-bottom:14px;">🎁</div>
+        <h3 style="font-size:18px;margin-bottom:8px;">Gratis Ongkir</h3>
+        <p style="font-size:13px;margin-bottom:16px;">Gratis ongkos kirim untuk pembelian minimal Rp 200.000. Berlaku ke seluruh wilayah.</p>
+        <div class="promo-code-box" onclick="navigator.clipboard.writeText('FREEONGKIR').then(()=>SK.toast('✅ Kode disalin!'))" style="display:inline-block;font-size:13px;padding:7px 16px;">FREEONGKIR</div>
+      </div>
+
+      <div class="card" style="padding:24px;">
+        <div style="font-size:40px;margin-bottom:14px;">🌿</div>
+        <h3 style="font-size:18px;margin-bottom:8px;">Bundle Ristik Premium</h3>
+        <p style="font-size:13px;margin-bottom:16px;">Beli 3 pcs ristik Vood atau Riquit, gratis 1 pcs. Stok terbatas, cepat pesan!</p>
+        <div class="promo-code-box" onclick="navigator.clipboard.writeText('RISTIK3+1').then(()=>SK.toast('✅ Kode disalin!'))" style="display:inline-block;font-size:13px;padding:7px 16px;">RISTIK3+1</div>
+      </div>
+
+      <div class="card" style="padding:24px;">
+        <div style="font-size:40px;margin-bottom:14px;">💨</div>
+        <h3 style="font-size:18px;margin-bottom:8px;">Member Baru Vape</h3>
+        <p style="font-size:13px;margin-bottom:16px;">Diskon 15% khusus pembelian pertama produk vape dan pod. Daftar via WhatsApp.</p>
+        <div class="promo-code-box" onclick="navigator.clipboard.writeText('NEWVAPE15').then(()=>SK.toast('✅ Kode disalin!'))" style="display:inline-block;font-size:13px;padding:7px 16px;">NEWVAPE15</div>
+      </div>
+
+      <div class="card" style="padding:24px;">
+        <div style="font-size:40px;margin-bottom:14px;">💱</div>
+        <h3 style="font-size:18px;margin-bottom:8px;">Kurs Spesial Hari Ini</h3>
+        <p style="font-size:13px;margin-bottom:16px;">Nikmati kurs terbaik untuk pembayaran dalam Baht (THB) dan Riel (KHR). Update setiap hari.</p>
+        <button class="btn btn-gold btn-sm" onclick="SK.setCurrency('THB')">Lihat Harga THB</button>
+      </div>
+
+      <div class="card" style="padding:24px;">
+        <div style="font-size:40px;margin-bottom:14px;">📦</div>
+        <h3 style="font-size:18px;margin-bottom:8px;">Paket Starter Vape</h3>
+        <p style="font-size:13px;margin-bottom:16px;">Starter kit + 2 liquid + cotton + coil. Hemat hingga 30% dibanding beli satuan.</p>
+        <button class="btn btn-gold btn-sm" onclick="SK.filterCategory('vape')">Lihat Produk Vape</button>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;padding:30px 0;">
+      <p style="margin-bottom:16px;font-size:14px;">Ada pertanyaan soal promo? Hubungi kami langsung!</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-tg" onclick="SK.navigateTo('contact')"><i class="fab fa-telegram"></i> Telegram</button>
+        <button class="btn btn-wa" onclick="SK.navigateTo('contact')"><i class="fab fa-whatsapp"></i> WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================
+     PAGE: ABOUT
+     ==================================================== -->
+<div class="page-section" id="page-about">
+  <div class="page-hero">
+    <div class="sec-tag" style="justify-content:center;margin-bottom:10px">Tentang Kami</div>
+    <h1><span class="text-gold">SMOKEKING</span> Store</h1>
+    <p>Toko rokok dan vape premium terpercaya. Produk original, harga bersaing.</p>
+  </div>
+  <div class="sec">
+    <div class="about-grid">
+      <div>
+        <div class="sec-tag" style="margin-bottom:12px">Kenapa Pilih Kami?</div>
+        <h2 style="margin-bottom:18px;">Terpercaya, Original,<br><span class="text-gold">Harga Terbaik</span></h2>
+        <p style="margin-bottom:28px;">SMOKEKING hadir sejak 2020 sebagai destinasi utama untuk produk rokok, vape, dan ristik premium. Kami berkomitmen menyediakan produk 100% original dengan harga yang transparan dalam tiga mata uang.</p>
+
+        <div class="about-feature">
+          <div class="about-icon"><i class="fas fa-shield-alt"></i></div>
+          <div>
+            <div class="about-feat-title">Produk 100% Original</div>
+            <div class="about-feat-text">Semua produk kami didapat langsung dari distributor resmi dan importir berlisensi.</div>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-icon"><i class="fas fa-truck"></i></div>
+          <div>
+            <div class="about-feat-title">Pengiriman Cepat</div>
+            <div class="about-feat-text">Proses packing dan pengiriman dilakukan dalam 1-2 jam setelah pembayaran dikonfirmasi.</div>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-icon"><i class="fas fa-coins"></i></div>
+          <div>
+            <div class="about-feat-title">3 Mata Uang</div>
+            <div class="about-feat-text">Belanja dalam Rupiah, Baht, atau Riel. Kurs update harian, transparan tanpa biaya tersembunyi.</div>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-icon"><i class="fas fa-headset"></i></div>
+          <div>
+            <div class="about-feat-title">Layanan 24/7</div>
+            <div class="about-feat-text">Tim kami siap melayani via WhatsApp, Telegram, dan Facebook setiap saat.</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="about-visual-box">
+          <span class="about-emoji-big">🚬</span>
+          <h3 style="margin-bottom:6px;">SMOKEKING Premium</h3>
+          <p style="font-size:13px;">Pilihan nomor satu untuk rokok, vape, dan ristik premium</p>
+          <div class="about-stats-grid">
+            <div class="about-stat-box">
+              <div class="about-stat-num text-gold">500+</div>
+              <div class="about-stat-label">Produk</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-num text-gold">10K+</div>
+              <div class="about-stat-label">Pelanggan</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-num text-gold">5★</div>
+              <div class="about-stat-label">Rating</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-num text-gold">3</div>
+              <div class="about-stat-label">Mata Uang</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================
+     PAGE: CONTACT
+     ==================================================== -->
+<div class="page-section" id="page-contact">
+  <div class="page-hero">
+    <div class="sec-tag" style="justify-content:center;margin-bottom:10px">Hubungi Kami</div>
+    <h1><span class="text-gold">Kontak &amp;</span> Dukungan</h1>
+    <p>Siap melayani 24/7. Hubungi kami via platform favorit Anda.</p>
+  </div>
+  <div class="sec">
+    <div class="contact-grid" style="margin-bottom:40px;">
+      <a class="contact-card contact-tg" data-contact="telegram" href="#" target="_blank">
+        <i class="fab fa-telegram"></i>
+        <div class="contact-card-name">Telegram</div>
+        <div class="contact-card-handle">@smokeking_official</div>
+      </a>
+      <a class="contact-card contact-wa" data-contact="whatsapp" href="#" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <div class="contact-card-name">WhatsApp</div>
+        <div class="contact-card-handle">+628123456789</div>
+      </a>
+      <a class="contact-card contact-fb" data-contact="facebook" href="#" target="_blank">
+        <i class="fab fa-facebook"></i>
+        <div class="contact-card-name">Facebook</div>
+        <div class="contact-card-handle">smokeking</div>
+      </a>
+      <a class="contact-card contact-ig" data-contact="instagram" href="#" target="_blank">
+        <i class="fab fa-instagram"></i>
+        <div class="contact-card-name">Instagram</div>
+        <div class="contact-card-handle">@smokeking_store</div>
+      </a>
+      <a class="contact-card contact-tt" href="https://tiktok.com/@smokeking" target="_blank" style="background:rgba(254,44,85,0.07);border-color:rgba(254,44,85,0.25);">
+        <i class="fab fa-tiktok" style="color:#fe2c55;"></i>
+        <div class="contact-card-name">TikTok</div>
+        <div class="contact-card-handle">@smokeking</div>
+      </a>
+    </div>
+
+    <div class="card" style="padding:28px;max-width:600px;margin:0 auto;">
+      <h3 style="margin-bottom:6px;">Jam Operasional</h3>
+      <p style="font-size:13px;margin-bottom:20px;">Tim kami aktif dan siap melayani di jam-jam berikut:</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div style="background:var(--bg3);border-radius:var(--radius-sm);padding:14px;">
+          <div style="font-size:12px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;">Senin – Jumat</div>
+          <div style="font-size:16px;font-weight:700;font-family:var(--font-head);">08.00 – 22.00</div>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--radius-sm);padding:14px;">
+          <div style="font-size:12px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;">Sabtu – Minggu</div>
+          <div style="font-size:16px;font-weight:700;font-family:var(--font-head);">09.00 – 21.00</div>
+        </div>
+      </div>
+      <div style="margin-top:20px;padding:14px;background:rgba(212,168,67,0.06);border:1px solid rgba(212,168,67,0.2);border-radius:var(--radius-sm);">
+        <p style="font-size:13px;color:var(--gray1);">
+          <i class="fas fa-info-circle" style="color:var(--gold);margin-right:6px;"></i>
+          Untuk keadaan darurat atau order mendesak, hubungi via Telegram karena respons paling cepat.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================
+     FOOTER (always visible)
+     ==================================================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-name"><span class="text-gold">🚬 SMOKEKING</span></div>
+        <p class="footer-desc">Toko rokok dan vape premium terpercaya. Produk original, harga terbaik, pengiriman cepat ke seluruh wilayah. Tersedia dalam tiga mata uang.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Produk</div>
+        <ul class="footer-links">
+          <li><a href="#" onclick="SK.filterCategory('rokok')">Rokok Filter</a></li>
+          <li><a href="#" onclick="SK.filterCategory('rokok')">Rokok Kretek</a></li>
+          <li><a href="#" onclick="SK.filterCategory('vape')">Vape &amp; POD</a></li>
+          <li><a href="#" onclick="SK.filterCategory('liquid')">Liquid Vape</a></li>
+          <li><a href="#" onclick="SK.filterCategory('ristik')">Ristik Premium</a></li>
+          <li><a href="#" onclick="SK.filterCategory('herbal')">Herbal</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigasi</div>
+        <ul class="footer-links">
+          <li><a href="#" onclick="SK.navigateTo('home')">Beranda</a></li>
+          <li><a href="#" onclick="SK.navigateTo('promo')">Promo</a></li>
+          <li><a href="#" onclick="SK.navigateTo('about')">Tentang Kami</a></li>
+          <li><a href="#" onclick="SK.navigateTo('contact')">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Mata Uang</div>
+        <ul class="footer-links">
+          <li><a href="#" onclick="SK.setCurrency('IDR')">🇮🇩 IDR — Rupiah</a></li>
+          <li><a href="#" onclick="SK.setCurrency('THB')">🇹🇭 THB — Baht</a></li>
+          <li><a href="#" onclick="SK.setCurrency('KHR')">🇰🇭 KHR — Riel</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 SMOKEKING Premium Store. Semua hak dilindungi.</div>
+      <div class="footer-socials">
+        <a data-contact="telegram" href="#" target="_blank"><i class="fab fa-telegram"></i></a>
+        <a data-contact="whatsapp" href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a data-contact="facebook" href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a data-contact="instagram" href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ====================================================
+     MOBILE BOTTOM NAV
+     ==================================================== -->
+<nav class="mobile-nav">
+  <div class="mobile-nav-grid">
+    <button class="mob-btn active" data-page="home"><i class="fas fa-home"></i> Home</button>
+    <button class="mob-btn" data-page="promo"><i class="fas fa-tag"></i> Promo</button>
+    <button class="mob-btn" id="cartMobBtn">
+      <i class="fas fa-shopping-cart"></i> Cart
+      <span class="mob-badge cart-count" style="display:none">0</span>
+    </button>
+    <button class="mob-btn" data-page="contact"><i class="fas fa-headset"></i> Kontak</button>
+    <button class="mob-btn" data-page="about"><i class="fas fa-store"></i> Tentang</button>
+  </div>
+</nav>
+
+<!-- ====================================================
+     ADMIN FAB
+     ==================================================== -->
+<button class="admin-fab" id="adminFab" title="Admin Panel">
+  <i class="fas fa-cog"></i>
+</button>
+
+<!-- ====================================================
+     CART MODAL
+     ==================================================== -->
+<div class="modal-overlay" id="cartModal">
+  <div class="modal-box" style="max-width:500px;">
+    <div class="modal-header">
+      <div class="modal-title"><i class="fas fa-shopping-cart" style="color:var(--gold);margin-right:8px;"></i> Keranjang Belanja</div>
+      <button class="modal-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <div id="cartList"></div>
+
+      <div class="empty-state" id="cartEmpty">
+        <span class="icon">🛒</span>
+        <h3>Keranjang Kosong</h3>
+        <p>Tambahkan produk untuk mulai berbelanja</p>
+      </div>
+
+      <div id="cartFooter" style="display:none;">
+        <div class="cart-total-area">
+          <div class="cart-total-row">
+            <span class="cart-total-label">Total Pembayaran</span>
+            <span class="cart-total-val text-gold" id="cartTotalVal">Rp 0</span>
+          </div>
+        </div>
+        <div style="margin-top:16px;">
+          <div class="checkout-name-row">
+            <div class="form-group">
+              <label class="form-label">Nama Pemesan</label>
+              <input class="form-control" id="buyerName" placeholder="Nama Anda...">
+            </div>
+            <div class="form-group">
+              <label class="form-label">No. HP / Catatan</label>
+              <input class="form-control" id="buyerAddress" placeholder="No. HP atau catatan...">
+            </div>
+          </div>
+          <div style="font-size:12px;color:var(--gray2);margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em;font-weight:600;">Kirim Pesanan Via:</div>
+          <div class="checkout-btns">
+            <button class="btn btn-tg" onclick="SK.checkout('telegram')"><i class="fab fa-telegram"></i> Telegram</button>
+            <button class="btn btn-wa" onclick="SK.checkout('whatsapp')"><i class="fab fa-whatsapp"></i> WhatsApp</button>
+            <button class="btn btn-fb" onclick="SK.checkout('facebook')"><i class="fab fa-facebook"></i> Facebook</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================
+     ADMIN MODAL
+     ==================================================== -->
+<div class="modal-overlay" id="adminModal">
+  <div class="modal-box" style="max-width:600px;">
+    <div class="modal-header">
+      <div class="modal-title"><i class="fas fa-shield-alt" style="color:var(--gold);margin-right:8px;"></i> Admin Panel</div>
+      <button class="modal-close" id="adminClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+
+      <!-- LOGIN FORM -->
+      <div id="adminLoginForm">
+        <p style="font-size:14px;color:var(--gray1);margin-bottom:20px;">Masukkan password untuk mengakses panel admin.</p>
+        <div class="form-group" style="margin-bottom:16px;">
+          <label class="form-label">Password Admin</label>
+          <input class="form-control" type="password" id="adminPw" placeholder="Password...">
+        </div>
+        <button class="btn btn-gold btn-full" id="adminLoginBtn"><i class="fas fa-sign-in-alt"></i> Masuk Admin</button>
+      </div>
+
+      <!-- DASHBOARD -->
+      <div id="adminDashboard" style="display:none;">
+        <div class="tabs" style="margin-bottom:20px;">
+          <button class="tab-btn active" data-tab="form">➕ Tambah/Edit</button>
+          <button class="tab-btn" data-tab="products">📋 Produk</button>
+          <button class="tab-btn" data-tab="contacts">📱 Kontak</button>
+        </div>
+
+        <!-- TAB: FORM -->
+        <div class="admin-tab-content" id="adminTab-form">
+          <input type="hidden" id="aEditId">
+          <div style="display:grid;gap:14px;">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Nama Produk *</label>
+                <input class="form-control" id="aN" placeholder="Nama produk...">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Emoji / Ikon</label>
+                <input class="form-control" id="aE" placeholder="🚬" maxlength="4">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Kategori</label>
+                <select class="form-control" id="aC">
+                  <option value="rokok">Rokok</option>
+                  <option value="vape">Vape / POD</option>
+                  <option value="liquid">Liquid</option>
+                  <option value="ristik">Ristik</option>
+                  <option value="herbal">Herbal</option>
+                  <option value="aksesoris">Aksesoris</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Badge</label>
+                <select class="form-control" id="aB">
+                  <option value="">Tidak Ada</option>
+                  <option value="new">NEW</option>
+                  <option value="hot">HOT</option>
+                  <option value="sale">SALE</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Harga IDR (Rp) *</label>
+                <input class="form-control" type="number" id="aP" placeholder="50000">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Harga Coret (IDR)</label>
+                <input class="form-control" type="number" id="aPO" placeholder="(opsional)">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Deskripsi</label>
+              <textarea class="form-control" id="aD" placeholder="Deskripsi singkat produk..."></textarea>
+            </div>
+            <button class="btn btn-gold btn-full" onclick="SK.saveProduct()">
+              <i class="fas fa-save"></i> Simpan Produk
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB: PRODUCTS -->
+        <div class="admin-tab-content" id="adminTab-products" style="display:none;">
+          <div id="adminProductList"></div>
+        </div>
+
+        <!-- TAB: CONTACTS -->
+        <div class="admin-tab-content" id="adminTab-contacts" style="display:none;">
+          <p style="font-size:13px;color:var(--gray1);margin-bottom:18px;">Perubahan kontak akan langsung diterapkan ke seluruh website.</p>
+          <div style="display:grid;gap:14px;">
+            <div class="form-group">
+              <label class="form-label"><i class="fab fa-telegram" style="color:#2aabee;"></i> Username Telegram</label>
+              <input class="form-control" id="ctTg" placeholder="username (tanpa @)">
+            </div>
+            <div class="form-group">
+              <label class="form-label"><i class="fab fa-whatsapp" style="color:#25d366;"></i> Nomor WhatsApp</label>
+              <input class="form-control" id="ctWa" placeholder="628123456789 (tanpa + atau 0)">
+            </div>
+            <div class="form-group">
+              <label class="form-label"><i class="fab fa-facebook" style="color:#1877f2;"></i> Username Facebook</label>
+              <input class="form-control" id="ctFb" placeholder="username Facebook">
+            </div>
+            <div class="form-group">
+              <label class="form-label"><i class="fab fa-instagram" style="color:#e1306c;"></i> Username Instagram</label>
+              <input class="form-control" id="ctIg" placeholder="username (tanpa @)">
+            </div>
+            <button class="btn btn-gold btn-full" onclick="SK.saveContacts()">
+              <i class="fas fa-save"></i> Simpan &amp; Terapkan Kontak
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /adminDashboard -->
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
